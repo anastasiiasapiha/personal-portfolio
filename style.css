@@ -887,6 +887,56 @@ nav a:hover {
 
 }
 /* =====================
+   FOOTER
+===================== */
+
+footer {
+
+    margin-top: 120px;
+
+    padding: 35px 8%;
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+footer p {
+
+    color: var(--secondary);
+
+}
+
+.footer-links {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+.footer-links a {
+
+    color: var(--secondary);
+
+    text-decoration: none;
+
+    transition: .3s;
+
+}
+
+.footer-links a:hover {
+
+    color: var(--accent);
+
+}
+
+/* =====================
    RESPONSIVE DESIGN
 ===================== */
 
